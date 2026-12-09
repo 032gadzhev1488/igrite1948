@@ -72,6 +72,8 @@ games = [
     "Rocket League",
     "CS 2",
     "GTA VI"
+    "Brawl Stars"
+    "Chess"
 ]
 
 genres = [
@@ -79,7 +81,9 @@ genres = [
     "Спортна",
     "Спортна",
     "Екшън",
-    "Екшън"
+    "Екшън",
+    "Екшън",
+    "Стратегия"
 ]
 
 images = [
@@ -87,7 +91,10 @@ images = [
     "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1506830/capsule_616x353.jpg?t=1712678728",
     "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRk7Mfvs6nGCe_HIR8kIiZD6yMBHHAEIvVSllNK1N6iA&s=10",
     "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLnWcDb--Z04hiEumasUqzFcRNvYwqR04BJILOIATLZA&s=10",
-    "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxU0lWi5Nero30cGnkS81LlCw4qIRBEw0cDLzU9u8QOA&s=10"
+    "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxU0lWi5Nero30cGnkS81LlCw4qIRBEw0cDLzU9u8QOA&s=10",
+    "https://cdn.cloudflare.steamstatic.com/steam/apps/1613050/header.jpg",
+    "https://images.chesscomfiles.com/uploads/v1/images_users/tiny_mce/PedroPinhata/phpO7cW7a.png"
+
 ]
 
 # Показване на игрите в две колони
