@@ -71,8 +71,8 @@ games = [
     "FIFA",
     "Rocket League",
     "CS 2",
-    "GTA VI"
-    "Brawl Stars"
+    "GTA VI",
+    "Brawl Stars",
     "Chess"
 ]
 
