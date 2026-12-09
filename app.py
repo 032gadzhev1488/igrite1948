@@ -1,9 +1,71 @@
 
+
 import streamlit as st
 
-st.title("🎮 Моята колекция от игри")
+st.set_page_config(
+    page_title="Моята колекция от игри",
+    page_icon="🎮",
+    layout="wide"
+)
 
-# Масиви с информация за игрите
+# Дизайн с CSS
+st.markdown("""
+<style>
+.stApp {
+    background: linear-gradient(135deg, #090979, #1b1b3a, #000000);
+}
+
+h1 {
+    text-align: center;
+    color: #00e5ff !important;
+    font-size: 45px !important;
+    text-shadow: 0 0 15px #00e5ff;
+}
+
+h2 {
+    color: #ffcc00 !important;
+    text-align: center;
+}
+
+.game-card {
+    background: linear-gradient(145deg, #252550, #11112b);
+    padding: 20px;
+    border-radius: 20px;
+    border: 2px solid #00e5ff;
+    box-shadow: 0 0 15px #00e5ff55;
+    text-align: center;
+    margin-bottom: 25px;
+    transition: 0.3s;
+}
+
+.game-card:hover {
+    transform: scale(1.03);
+    box-shadow: 0 0 25px #00e5ff;
+}
+
+.game-name {
+    color: #ffffff;
+    font-size: 25px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.genre {
+    color: #ffcc00;
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+img {
+    border-radius: 15px;
+}
+</style>
+""", unsafe_allow_html=True)
+
+st.title("🎮 МОЯТА КОЛЕКЦИЯ ОТ ИГРИ")
+st.markdown("<h2>🔥 Моите любими игри 🔥</h2>",
+            unsafe_allow_html=True)
+
 games = [
     "Fortnite",
     "FIFA",
@@ -28,21 +90,28 @@ images = [
     "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxU0lWi5Nero30cGnkS81LlCw4qIRBEw0cDLzU9u8QOA&s=10"
 ]
 
-# Извеждане на игрите в две колони
-st.header("🎮 Моите любими игри")
-
+# Показване на игрите в две колони
 col1, col2 = st.columns(2)
 
 for i in range(len(games)):
-    if i % 2 == 0:
-        with col1:
-            st.subheader(games[i])
-            st.write("Жанр:", genres[i])
-            st.image(images[i], width=250)
-    else:
-        with col2:
-            st.subheader(games[i])
-            st.write("Жанр:", genres[i])
-            st.image(images[i], width=250)
+    col = col1 if i % 2 == 0 else col2
 
-    st.divider()
+    with col:
+        st.markdown(f"""
+        <div class="game-card">
+            <div class="game-name">🎮 {games[i]}</div>
+            <div class="genre">Жанр: {genres[i]}</div>
+        </div>
+        """, unsafe_allow_html=True)
+
+        st.image(images[i], use_container_width=True)
+
+st.markdown("""
+<hr>
+<h3 style="text-align:center; color:#00e5ff;">
+🏆 Геймърската ми колекция 🏆
+</h3>
+<p style="text-align:center; color:white;">
+Благодаря, че разгледа моята колекция! 🎮
+</p>
+""", unsafe_allow_html=True)
